@@ -1,0 +1,23 @@
+.search-box {
+  display: flex;
+  width: 420px;
+  background: white;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  padding: 10px 15px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-box button {
+  background: #340361;
+  border: none;
+  padding: 0 18px;
+  color: white;
+  cursor: pointer;
+}
